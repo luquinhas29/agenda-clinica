@@ -1,7 +1,5 @@
 package com.estudo.agenda.entity;
 
-import java.util.Date;
-
 public class Paciente {
 
     public String nome;
@@ -26,7 +24,7 @@ public class Paciente {
     }
 
     public String getDataNascimento(){
-        return this.getDataNascimento();
+        return this.dataNascimento;
     }
 
     @Override
