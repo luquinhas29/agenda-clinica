@@ -2,9 +2,9 @@ package com.estudo.agenda.entity;
 
 public class Paciente {
 
-    public String nome;
-    public String cpf;
-    public String dataNascimento;
+    private String nome;
+    private String cpf;
+    private String dataNascimento;
 
     public Paciente(String nome, String cpf, String dataNascimento){
         if(nome == null || nome.isBlank()){
@@ -15,16 +15,21 @@ public class Paciente {
         this.dataNascimento = dataNascimento;
     }
 
-    public String getNome(){
-        return this.nome;
+
+    public String getNome() {
+        return nome;
     }
 
-    public String getCpf(){
-        return this.cpf;
+    public void setNome(String nome) {
+        this.nome = nome;
     }
 
-    public String getDataNascimento(){
-        return this.dataNascimento;
+    public String getCpf() {
+        return cpf;
+    }
+
+    public String getDataNascimento() {
+        return dataNascimento;
     }
 
     @Override
