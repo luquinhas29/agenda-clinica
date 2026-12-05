@@ -20,7 +20,10 @@ public class Paciente {
         return nome;
     }
 
-    public void setNome(String nome) {
+    public void alterarNome(String nome) {
+        if(nome == null || nome.isBlank()){
+            throw new IllegalArgumentException("nome vazio");
+        }
         this.nome = nome;
     }
 
