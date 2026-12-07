@@ -16,5 +16,13 @@ public class Main {
         System.out.println(ana.toString());
         System.out.println(bruno.toString());
         System.out.println(caio.toString());
+
+        CadastroPacientes cadastro = new CadastroPacientes();
+        cadastro.adicionar(ana);
+        cadastro.adicionar(bruno);
+        cadastro.adicionar(caio);
+
+        System.out.println(cadastro.buscarPorCpf("111.111.111-11"));
+        System.out.println(cadastro.buscarPorCpf("000.000.000-00"));
         }
     }
