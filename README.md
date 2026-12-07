@@ -14,4 +14,8 @@ com este construtor nao existe metodo sem cpf, o codigo nem compila se falta alg
 Aula 3
 O dado do paciente que nao pode mudar e o cpf e data de nascimento, o unico que pode mudar e nome.
 
+Aula 4
+O que o buscarPorCpf devolve quando ninguém tem aquele CPF?
+R - Devolve null.
+
 
