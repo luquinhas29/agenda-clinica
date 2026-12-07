@@ -18,4 +18,7 @@ Aula 4
 O que o buscarPorCpf devolve quando ninguém tem aquele CPF?
 R - Devolve null.
 
+Aula 5
+Quem deve capturar essa exceção, o cadastro ou quem chamou o cadastro?
+R - Quem chamou o cadastro
 
