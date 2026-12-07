@@ -24,7 +24,7 @@ public class Paciente {
 
     public void alterarNome(String nome) {
         if(nome == null || nome.isBlank()){
-            throw new IllegalArgumentException("nome vazio");
+            throw new PacienteInvalidoException("nome vazio");
         }
         this.nome = nome;
     }

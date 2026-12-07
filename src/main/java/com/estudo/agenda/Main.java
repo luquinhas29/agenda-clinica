@@ -1,6 +1,8 @@
 package com.estudo.agenda;
 
 import com.estudo.agenda.entity.Paciente;
+import com.estudo.agenda.exceptions.CpfDuplicadoException;
+import com.estudo.agenda.exceptions.PacienteInvalidoException;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -24,5 +26,17 @@ public class Main {
 
         System.out.println(cadastro.buscarPorCpf("111.111.111-11"));
         System.out.println(cadastro.buscarPorCpf("000.000.000-00"));
+
+        try {
+            new Paciente(" ", "444.444.444-44", "1995-01-01");
+        } catch (PacienteInvalidoException e) {
+            System.out.println(e.getMessage());
+        }
+
+        try {
+            cadastro.adicionar(new Paciente("Ana 2", "111.111.111-11", "1992-02-02"));
+        } catch (CpfDuplicadoException e) {
+            System.out.println(e.getMessage());
+        }
         }
     }
