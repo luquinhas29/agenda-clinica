@@ -1,6 +1,7 @@
 package com.estudo.agenda;
 
 import com.estudo.agenda.entity.Paciente;
+import com.estudo.agenda.exceptions.CpfDuplicadoException;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,7 +12,7 @@ public class CadastroPacientes{
 
     public void adicionar(Paciente paciente){
         if(buscarPorCpf(paciente.getCpf()) != null){
-            throw new IllegalArgumentException("CPF duplicado");
+            throw new CpfDuplicadoException("CPF duplicado "+paciente.getCpf());
         }
         pacientes.add(paciente);
     }

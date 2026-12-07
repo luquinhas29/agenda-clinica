@@ -1,5 +1,7 @@
 package com.estudo.agenda.entity;
 
+import com.estudo.agenda.exceptions.PacienteInvalidoException;
+
 public class Paciente {
 
     private String nome;
@@ -8,7 +10,7 @@ public class Paciente {
 
     public Paciente(String nome, String cpf, String dataNascimento){
         if(nome == null || nome.isBlank()){
-            throw new IllegalArgumentException("nome vazio");
+            throw new PacienteInvalidoException("nome vazio");
         }
         this.nome = nome;
         this.cpf = cpf;
