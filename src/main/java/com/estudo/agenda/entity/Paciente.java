@@ -35,4 +35,11 @@ public class Paciente {
     public String getDataNascimento() {
         return dataNascimento;
     }
+
+    @Override
+    public String toString() {
+        return "Nome = " + nome
+                + " CPF = " + cpf
+                + " Data de Nascimento = " + dataNascimento;
+    }
 }
