@@ -8,11 +8,11 @@ import java.util.List;
 
 public class CadastroPacientes{
 
-    private final List<Paciente> pacientes =  new ArrayList<>();
+    private final List<Paciente> pacientes = new ArrayList<>();
 
     public void adicionar(Paciente paciente){
         if(buscarPorCpf(paciente.getCpf()) != null){
-            throw new CpfDuplicadoException("CPF duplicado "+paciente.getCpf());
+            throw new CpfDuplicadoException("cpf duplicado "+paciente.getCpf());
         }
         pacientes.add(paciente);
     }
@@ -24,7 +24,7 @@ public class CadastroPacientes{
     public Paciente buscarPorCpf(String cpf){
         for(Paciente paciente : pacientes){
             if(paciente.getCpf().equals(cpf)){
-                return paciente;
+                return  paciente;
             }
         }
         return null;
