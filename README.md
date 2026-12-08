@@ -22,3 +22,7 @@ Aula 5
 Quem deve capturar essa exceção, o cadastro ou quem chamou o cadastro?
 R - Quem chamou o cadastro
 
+Aula 6
+Falto o toString sem ele a impressao do paciente usava o texto padrao do java
+
+
